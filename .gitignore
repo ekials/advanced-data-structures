@@ -1,0 +1,6 @@
+*.exe
+*.o
+.vs/
+.vscode/
+x64/
+clusters_*.csv
